@@ -1,0 +1,44 @@
+{
+  "name": "@r0computer/tuf",
+  "version": "0.3.0",
+  "description": "A minimal TUF (The Update Framework) client for browsers and Node.js: fetches and verifies signed metadata and targets. Used by r0 to fetch trust roots safely.",
+  "main": "dist/tuf.js",
+  "types": "dist/tuf.d.ts",
+  "type": "module",
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20.19"
+  },
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/tuf.d.ts",
+      "default": "./dist/tuf.js"
+    },
+    "./node": {
+      "types": "./dist/storage/filesystem.d.ts",
+      "default": "./dist/storage/filesystem.js"
+    }
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@r0computer/crypto": "0.3.0"
+  },
+  "keywords": [
+    "theupdateframework",
+    "tuf",
+    "browser",
+    "typescript"
+  ],
+  "author": "r0 <dev@r0.computer>",
+  "homepage": "https://r0.computer",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/r0computer/r0-tuf.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
